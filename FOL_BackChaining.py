@@ -1,4 +1,4 @@
-# ollama_to_backchain.py
+#Lars Voigt-Bui
 
 import re
 import requests
