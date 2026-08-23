@@ -1,0 +1,16 @@
+Tutorial to Run Task 7:
+
+Step 0: Have the following packages in stalled to run program: 
+	pip install requests
+
+	MUST INSTALL OLLAMA LLM: https://ollama.com/download
+
+Step 1: Run python LangGraphing.py
+
+Step 2: Enter your Facts and Rules in natural/English Language, enter "END" to finish the process of entering Facts and Rules
+
+Step 3: Enter the query you want answered.
+
+Step 4: Wait for the program to translate the Facts, Rules, and Query into Prolog code
+
+Step 5: After Prolog code has been generated/interpreted you have the answer to your query printed. 
