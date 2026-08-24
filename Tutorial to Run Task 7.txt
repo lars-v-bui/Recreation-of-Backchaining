@@ -5,7 +5,7 @@ Step 0: Have the following packages in stalled to run program:
 
 	MUST INSTALL OLLAMA LLM: https://ollama.com/download
 
-Step 1: Run python LangGraphing.py
+Step 1: Run python FOLBackChaining.py
 
 Step 2: Enter your Facts and Rules in natural/English Language, enter "END" to finish the process of entering Facts and Rules
 
